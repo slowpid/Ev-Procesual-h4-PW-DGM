@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osito Mimoso · Regala abrazos que duran para siempre</title>
+  <meta name="description" content="Tienda online de ositos de peluche adorables, gigantes, románticos y ediciones especiales para regalar amor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-mark">♥</span>
+        <span>Osito Mimoso</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+        <button class="cart-btn" id="cartBtn" aria-label="Abrir carrito">
+          🛍 <span class="hide-sm">Carrito</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="chip">✨ Hecho con amor desde 2015</span>
+          <h1>Regala abrazos que duran <em>para siempre</em>.</h1>
+          <p>Ositos de peluche cuidadosamente diseñados para acompañar los momentos más especiales: cumpleaños, aniversarios, recién nacidos o sólo porque sí.</p>
+          <div class="hero-cta">
+            <a href="#catalogo" class="btn btn-primary">Ver catálogo →</a>
+            <a href="#nosotros" class="btn btn-ghost">Nuestra historia</a>
+          </div>
+          <ul class="hero-bullets">
+            <li>🚚 Envío gratis +$50</li>
+            <li>🛡 Calidad premium</li>
+            <li>⭐ 4.9/5 valoración</li>
+          </ul>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f99?auto=format&fit=crop&w=900&q=80" alt="Osito de peluche cremoso con lazo rosa" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED ============ -->
+    <section class="section container">
+      <div class="section-head">
+        <div>
+          <h2>Destacados</h2>
+          <p>Una selección especial de los favoritos de la casa.</p>
+        </div>
+      </div>
+      <div class="grid grid-products" id="featuredGrid"></div>
+    </section>
+
+    <!-- ============ PROMO ============ -->
+    <section class="container">
+      <div class="promo">
+        <span class="chip">✨ Oferta especial</span>
+        <h3>2x1 en Osos Románticos</h3>
+        <p>Hasta fin de mes. Lleva dos abrazos al precio de uno y duplica el cariño.</p>
+        <a href="#catalogo" class="btn btn-primary">Aprovechar oferta →</a>
+      </div>
+    </section>
+
+    <!-- ============ BESTSELLERS ============ -->
+    <section class="section container">
+      <div class="section-head">
+        <div>
+          <h2>Los más mimados</h2>
+          <p>Los ositos que más alegrías regalan.</p>
+        </div>
+      </div>
+      <div class="grid grid-products" id="bestsellersGrid"></div>
+    </section>
+
+    <!-- ============ CATALOGO ============ -->
+    <section class="section container" id="catalogo">
+      <div class="section-head center">
+        <div>
+          <h2>Catálogo</h2>
+          <p>Encuentra el abrazo perfecto entre nuestras colecciones.</p>
+        </div>
+      </div>
+
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="🔎 Buscar por nombre…" />
+      </div>
+
+      <div class="filters" id="filters"></div>
+
+      <p class="result-count" id="resultCount"></p>
+
+      <div class="grid grid-products" id="catalogGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        No encontramos ositos con ese nombre. Prueba otra búsqueda 🧸
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials">
+      <div class="container">
+        <h2>Familias felices</h2>
+        <p class="muted">Lo que dicen quienes ya viven un abrazo Mimoso.</p>
+        <div class="grid grid-3" id="testimonials"></div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="section container center">
+      <h2>Recibe abrazos en tu inbox</h2>
+      <p class="muted">Novedades, ediciones limitadas y descuentos exclusivos.</p>
+      <form class="newsletter" id="newsletterForm">
+        <input type="email" required placeholder="tu@email.com" />
+        <button class="btn btn-primary" type="submit">Suscribirme</button>
+      </form>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="section container" id="nosotros">
+      <div class="section-head center">
+        <div>
+          <h2>Una historia hecha de abrazos</h2>
+          <p>Osito Mimoso nació en 2015 en un pequeño taller, con una sola idea: crear peluches que se sintieran como el primer abrazo de la mañana.</p>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>Nuestra historia</h3>
+          <p>Todo comenzó cuando Marina, nuestra fundadora, le regaló a su abuela un osito cosido a mano. Aquel peluche acompañó a la familia durante años y se convirtió en símbolo de algo que queríamos compartir: que un objeto puede guardar amor para siempre.</p>
+          <p>Hoy seguimos diseñando cada osito con la misma intención: que detrás de cada puntada exista una historia, un recuerdo, una persona especial.</p>
+        </div>
+        <div>
+          <h3>Nuestra misión</h3>
+          <p>Creemos que los grandes momentos merecen compañeros suaves. Por eso fabricamos ositos con materiales hipoalergénicos, costuras reforzadas y un toque artesanal en cada detalle.</p>
+          <p>Queremos que cada Osito Mimoso se convierta en parte de un recuerdo inolvidable.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section container" id="contacto">
+      <div class="section-head center">
+        <div>
+          <h2>Hablemos</h2>
+          <p>¿Una idea, un pedido especial o sólo decir hola? Aquí estamos.</p>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <aside class="contact-info">
+          <div class="info-card"><strong>✉ Email</strong><span>hola@ositomimoso.com</span></div>
+          <div class="info-card"><strong>☎ Teléfono</strong><span>+34 600 123 456</span></div>
+          <div class="info-card"><strong>📍 Taller</strong><span>Calle de los Peluches 12, Madrid</span></div>
+        </aside>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="success-msg" id="contactSuccess" hidden>✅ ¡Tu mensaje ha sido enviado con éxito!</div>
+          <div class="row">
+            <label>
+              Nombre
+              <input type="text" name="name" id="cName" />
+              <span class="error" id="errName"></span>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" id="cEmail" />
+              <span class="error" id="errEmail"></span>
+            </label>
+          </div>
+          <label>
+            Asunto
+            <input type="text" name="subject" id="cSubject" />
+            <span class="error" id="errSubject"></span>
+          </label>
+          <label>
+            Mensaje
+            <textarea name="message" id="cMessage" rows="5"></textarea>
+            <span class="error" id="errMessage"></span>
+          </label>
+          <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand"><span class="brand-mark">♥</span><span>Osito Mimoso</span></div>
+        <p class="muted">Regala abrazos que duran para siempre.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>hola@ositomimoso.com</li>
+          <li>+34 600 123 456</li>
+          <li>Calle de los Peluches 12</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Osito Mimoso. Todos los derechos reservados.</div>
+  </footer>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-head">
+      <h3>🛍 Tu carrito</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <div class="cart-foot" id="cartFoot" hidden>
+      <div class="total-row"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+      <button class="btn btn-primary full" id="checkoutBtn">Finalizar compra</button>
+    </div>
+  </aside>
+
+  <!-- ============ TOAST ============ -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
